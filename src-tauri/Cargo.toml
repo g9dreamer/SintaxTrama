@@ -5,7 +5,7 @@ edition = "2021"
 license = "MIT"
 authors = ["G9C_Studios"]
 description = "Editor local de Markdown y texto para Windows"
-repository = "https://github.com/Masaky24/SintaxTrama"
+repository = "https://github.com/g9dreamer/SintaxTrama"
 
 [[bin]]
 name = "SintaxTrama"

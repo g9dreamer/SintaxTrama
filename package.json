@@ -5,9 +5,9 @@
   "description": "Editor local de Markdown y texto para Windows, con vistas técnica y de escritura y recuperación protegida.",
   "license": "MIT",
   "author": "G9C_Studios",
-  "repository": { "type": "git", "url": "https://github.com/Masaky24/SintaxTrama.git" },
-  "homepage": "https://github.com/Masaky24/SintaxTrama",
-  "bugs": { "url": "https://github.com/Masaky24/SintaxTrama/issues" },
+  "repository": { "type": "git", "url": "https://github.com/g9dreamer/SintaxTrama.git" },
+  "homepage": "https://github.com/g9dreamer/SintaxTrama",
+  "bugs": { "url": "https://github.com/g9dreamer/SintaxTrama/issues" },
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1",
